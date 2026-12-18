@@ -1,0 +1,29 @@
+{
+  "name": "lyricvideoai-mcp",
+  "version": "1.0.0",
+  "description": "Free word-synced lyric video & .LRC/.SRT/.VTT/.ASS subtitle tools for LyricVideo AI.",
+  "homepage": "https://lyricvideoai.com",
+  "author": "LyricVideo AI Team <support@lyricvideoai.com>",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "dsh-plugin",
+    "deepseek-harness",
+    "agent-skills",
+    "lyric-video",
+    "lrc",
+    "karaoke"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml",
+      "icon": "./icon.svg",
+      "locales": {
+        "en": "./locale/en.json",
+        "zh-CN": "./locale/zh-CN.json"
+      },
+      "detail": "./docs/DETAIL.md"
+    }
+  }
+}

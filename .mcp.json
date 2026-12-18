@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lyricvideoai": {
+      "type": "http",
+      "url": "https://lyricvideoai.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+plugins:
+  '@deepseek-ai/dsh-mcp-client':
+    servers:
+      lyricvideoai:
+        transport: streamable-http
+        url: https://lyricvideoai.com/mcp
+        failOnStartupError: false

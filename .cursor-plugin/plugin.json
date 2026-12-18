@@ -1,0 +1,15 @@
+{
+  "name": "lyricvideo-ai",
+  "displayName": "LyricVideo AI — Timed Lyrics & Visualizer MCP",
+  "version": "1.0.0",
+  "description": "Free word-synced lyric video & .LRC/.SRT/.VTT/.ASS subtitle tools for LyricVideo AI.",
+  "publisher": "LyricVideo AI",
+  "homepage": "https://lyricvideoai.com",
+  "icon": "assets/icon.png",
+  "mcpServers": {
+    "lyricvideoai": {
+      "type": "http",
+      "url": "https://lyricvideoai.com/mcp"
+    }
+  }
+}

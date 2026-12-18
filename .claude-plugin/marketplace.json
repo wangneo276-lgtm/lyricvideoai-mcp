@@ -1,0 +1,15 @@
+{
+  "name": "lyricvideo-ai-marketplace",
+  "owner": {
+    "name": "LyricVideo AI Team",
+    "email": "support@lyricvideoai.com"
+  },
+  "plugins": [
+    {
+      "name": "lyricvideo-ai",
+      "source": "./",
+      "description": "Free word-synced lyric video & .LRC/.SRT/.VTT/.ASS subtitle tools for LyricVideo AI.",
+      "version": "1.0.0"
+    }
+  ]
+}

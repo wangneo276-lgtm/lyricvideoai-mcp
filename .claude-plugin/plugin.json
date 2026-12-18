@@ -1,0 +1,28 @@
+{
+  "name": "lyricvideo-ai",
+  "version": "1.0.0",
+  "description": "Free word-synced lyric video & .LRC/.SRT/.VTT/.ASS subtitle tools for LyricVideo AI.",
+  "author": {
+    "name": "LyricVideo AI Team",
+    "email": "support@lyricvideoai.com",
+    "url": "https://lyricvideoai.com"
+  },
+  "homepage": "https://lyricvideoai.com",
+  "license": "MIT",
+  "keywords": [
+    "lyric-video",
+    "lrc",
+    "srt",
+    "karaoke",
+    "music-visualizer",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json",
+  "commands": [
+    "./commands/sync-lyrics.md",
+    "./commands/spotify-canvas.md"
+  ],
+  "skills": [
+    "./skills/lyricvideo-ai"
+  ]
+}

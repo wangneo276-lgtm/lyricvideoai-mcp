@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.lyricvideoai/lyricvideoai-mcp",
+  "title": "LyricVideo AI MCP Server",
+  "description": "Free word-synced lyric video & .LRC/.SRT/.VTT/.ASS subtitle tools for LyricVideo AI.",
+  "version": "1.0.0",
+  "websiteUrl": "https://lyricvideoai.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://lyricvideoai.com/mcp"
+    }
+  ]
+}
